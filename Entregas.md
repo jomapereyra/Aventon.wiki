@@ -1,5 +1,6 @@
 # Entrega 1# 
-[Entrevista 1](https://docs.google.com/document/d/1mHOTsZsASvJmhWvDmstAY88GbgPCXrCBJoiRGlHPNiI/edit)
+
+[Entrevista 1](https://drive.google.com/file/d/1nykkdUHDbn9Kegbozu2IRwoA7wCO4ByW/view?usp=sharing)
 
 
 [Entrevista 2](https://drive.google.com/open?id=1b6z24ur6BXHxV6yCx3Z8VphuADTZgbZo)
