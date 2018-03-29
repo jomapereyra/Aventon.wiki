@@ -1,3 +1,4 @@
+> **Esta página esta asignada para la publicacion de todas las entregas de este proyecto**
 # Entrega 1# 
 
 [Entrevista 1](https://drive.google.com/file/d/1nykkdUHDbn9Kegbozu2IRwoA7wCO4ByW/view?usp=sharing)
