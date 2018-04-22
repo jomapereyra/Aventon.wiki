@@ -8,3 +8,6 @@
 
 
 [SRS](https://drive.google.com/open?id=17jvQL-QLb4UR8sFcMFxlnKr8uvHGuRg_)
+
+# Entrega 2#
+![Diseño de la base de datos](https://drive.google.com/open?id=1KeXypXKY6AgZ89AjmDeSOKDXeIRIbm0F)
